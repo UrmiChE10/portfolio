@@ -1,4 +1,4 @@
-# Nusrat Jahan Urmi · ESG & Sustainability Data Analyst
+# Nusrat Jahan Urmi · Climate, ESG & Sustainability Data Analyst
 
 Portfolio website: https://urmiche10.github.io/portfolio/
 
